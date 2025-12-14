@@ -1,0 +1,24 @@
+[package]
+name = "censer"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Molten Labs <hello@moltenlabs.dev>"]
+license = "MIT OR Apache-2.0"
+description = "Beautiful, structured logging for the terminal ⚒️"
+repository = "https://github.com/moltenlabs/censer"
+homepage = "https://molten.dev"
+documentation = "https://docs.rs/censer"
+readme = "README.md"
+keywords = ["logging", "terminal", "cli", "pretty", "structured"]
+categories = ["command-line-interface", "development-tools::debugging"]
+include = ["src/**/*", "Cargo.toml", "LICENSE-*", "README.md", "CHANGELOG.md"]
+
+[dependencies]
+glyphs = "0.1"
+molten_brand = { version = "0.1", optional = true }
+chrono = "0.4"
+
+[features]
+default = []
+brand = ["molten_brand"]
